@@ -78,6 +78,7 @@ This repository redistributes and packages data from the following open-source p
 | [motaitalic/devanagari-documentation](https://github.com/motaitalic/devanagari-documentation) | `bho`, `brx`, `doi`, `ks`, `mai`, `raj` |
 | [Zaanthai/balochi-dictionary](https://huggingface.co/datasets/Zaanthai/balochi-dictionary) & [mainkilora/Balochi-Multilingual-dataset](https://huggingface.co/datasets/mainkilora/Balochi-Multilingual-dataset) | `bgn` |
 | [Unicode CLDR](https://github.com/unicode-org/cldr) | `blo` |
+| [Kaeshir Dictionary](https://github.com/izan-majeed/kaeshir-dictionary-data) (MIT), counted by [`scripts/import_kaeshir_ks_latn.py`](../scripts/import_kaeshir_ks_latn.py) | `ks` (`ks_latn`) |
 | [amlan107/chakma-nmt-complete-dataset](https://huggingface.co/datasets/amlan107/chakma-nmt-complete-dataset) & [dipongkar01/chakma-language](https://huggingface.co/datasets/dipongkar01/chakma-language) | `ccp` |
 | [Tagalog Wikipedia Dump & Hermit Dave FrequencyWords](https://dumps.wikimedia.org/tlwiki/) | `fil` |
 | [eBible Corpus](https://huggingface.co/datasets/DavidCBaines/ebible_corpus) & [Glot500](https://huggingface.co/datasets/cis-lmu/Glot500) | `quc` |
@@ -602,7 +603,9 @@ fragments; Karakalpak (`kaa`), whose MADLAD text is Uzbek; Iu Mien and Tausug
 (`ium`, `tsg`), whose text is pinyin-like junk and kitchen-cabinet spam. Web text
 has no way to give Kashmiri in Devanagari, Dogri or Rajasthani much: `doi`, `raj`
 and `gbm` got a few thousand pairs from under 70,000 words. The `ks_arab` folder
-is Kashmiri in the Perso-Arabic script the app's layout types; `ks` is Devanagari.
+is Kashmiri in the Perso-Arabic script the app's layout types; `ks` is Devanagari,
+and `ks_latn` is Kashmiri in the plain Latin letters people type it in, from the
+Kaeshir Dictionary's meanings and example sentences.
 
 Rebuild one language with:
 

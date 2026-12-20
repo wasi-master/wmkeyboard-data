@@ -62,6 +62,13 @@ their conformance tables, unchanged, under data/bn/khipro/:
   Copyright (c) 2024 rank_coder
   Licensed under the MIT License; see data/LICENSE-KHIPRO-MIT.txt.
 
+data/ks/ks_latn.txt.gz is counted from the collected words of the Kaeshir
+Dictionary (izan-majeed/kaeshir-dictionary-data) by
+scripts/import_kaeshir_ks_latn.py:
+
+  Copyright (c) 2026 Izan
+  Licensed under the MIT License; see data/LICENSE-KAESHIR-MIT.txt.
+
 The offline dictionaries under dictionary/ are derived works of:
 
   Open English WordNet 2024, https://en-word.net/
